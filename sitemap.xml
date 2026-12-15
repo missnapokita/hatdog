@@ -3,12 +3,12 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://masterkit.it.com/</loc>
-    <lastmod>2026-09-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://masterkit.it.com/assets/masterkit-icon.png</image:loc>
-      <image:caption>Masterkit GFX Android app icon</image:caption>
+      <image:loc>https://masterkit.it.com/assets/moba-app-logo.png</image:loc>
+      <image:caption>Moba Toolkit Android app icon</image:caption>
     </image:image>
   </url>
 </urlset>
