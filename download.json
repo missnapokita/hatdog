@@ -1,10 +1,10 @@
 {
   "enabled": true,
-  "download_url": "https://github.com/missnapokita/bisaya/releases/download/ghfu-mobile-files-v1/71c5204b-mwg23ghq-1-ua2q3-Masterkit-Injector.apk",
-  "version": "1.1",
-  "file_size": "18 MB",
+  "download_url": "https://github.com/missnapokita/game_boss/releases/download/ghfu-mobile-files-v1/b95cfbc2-mxo53y5n-1-vsxi0-Moba-Toolkit.apk",
+  "version": "15",
+  "file_size": "22.3 MB",
   "platform": "Android",
-  "updated": "November 14, 2026",
+  "updated": "December 15, 2026",
   "button_text": "Download Masterkit APK",
-  "note": "Download the latest Masterkit GFX APK. If Android reports a package or signature conflict, uninstall the older Masterkit build before installing this release."
+  "note": "Download the latest Moba Toolkit APK. If Android reports a package or signature conflict, uninstall the older Moba Toolkit build before installing this release."
 }
